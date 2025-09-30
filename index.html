@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rahul kori Practice website</title>
+  <meta name="description" content="Practice — streaming: unlimited movies, TV shows and more." />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Particles (needed for particlesJS) -->
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"><span class="logo-red">Rahul</span>Kori Part1</div>
+      <div class="header-controls">
+        <label for="lang" class="visually-hidden">Language</label>
+        <select id="lang" class="lang-select" aria-label="Language selection">
+          <option value="en">English</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+          <option value="fr">Français (French)</option>
+          <option value="es">Español (Spanish)</option>
+          <option value="de">Deutsch (German)</option>
+          <option value="pt">Português (Portuguese)</option>
+          <option value="zh">中文 (Chinese)</option>
+          <option value="ja">日本語 (Japanese)</option>
+          <option value="ru">Русский (Russian)</option>
+          <option value="ar">العربية (Arabic)</option>
+        </select>
+        <a href="#" class="btn btn-signin" data-i18n="signin">Sign In</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div id="particles-js"></div>
+    <div class="container hero-content">
+      <!-- keep plain text here; JS will wrap words in spans for the hover effect -->
+      <h1 class="hero-title" data-i18n="hero_title">Unlimited movies, TV shows and more</h1>
+      <p class="hero-sub" data-i18n="hero_sub">Starts at ₹149. Cancel at any time.</p>
+      <p class="hero-note" data-i18n="hero_note">Ready to watch? Enter your email to create or restart your membership.</p>
+
+      <form class="email-cta" action="#" method="get" novalidate>
+        <label class="visually-hidden" for="email">Email</label>
+        <input id="email" class="email-input" type="email" data-i18n-placeholder="email_placeholder" placeholder="Email address" required>
+        <button class="btn btn-primary" type="submit" data-i18n="get_started">Get Started</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- TRENDING -->
+  <section class="trending">
+    <div class="container">
+      <h2 class="section-title" data-i18n="trending">Trending Now</h2>
+
+      <div class="carousel-wrapper" aria-label="Trending carousel">
+        <button class="carousel-btn left" aria-label="Scroll left">&#10094;</button>
+
+        <!-- Track -->
+        <div class="carousel-track" role="list">
+          <div class="poster" role="listitem"><img src="assets/poster1.jpg" alt="Poster 1" loading="lazy" onerror="this.src='https://picsum.photos/320/480?random=101'"><span class="poster-rank">1</span></div>
+          <div class="poster" role="listitem"><img src="assets/poster2.jpg" alt="Poster 2" loading="lazy" onerror="this.src='https://picsum.photos/320/480?random=102'"><span class="poster-rank">2</span></div>
+          <div class="poster" role="listitem"><img src="assets/poster3.jpg" alt="Poster 3" loading="lazy" onerror="this.src='https://picsum.photos/320/480?random=103'"><span class="poster-rank">3</span></div>
+          <div class="poster" role="listitem"><img src="assets/poster4.jpg" alt="Poster 4" loading="lazy" onerror="this.src='https://picsum.photos/320/480?random=104'"><span class="poster-rank">4</span></div>
+          <div class="poster" role="listitem"><img src="assets/poster5.jpg" alt="Poster 5" loading="lazy" onerror="this.src='https://picsum.photos/320/480?random=105'"><span class="poster-rank">5</span></div>
+          <div class="poster" role="listitem"><img src="assets/poster6.jpg" alt="Poster 6" loading="lazy" onerror="this.src='https://picsum.photos/320/480?random=106'"><span class="poster-rank">6</span></div>
+          <div class="poster" role="listitem"><img src="assets/poster7.jpg" alt="Poster 7" loading="lazy" onerror="this.src='https://picsum.photos/320/480?random=107'"><span class="poster-rank">7</span></div>
+          <div class="poster" role="listitem"><img src="assets/poster8.jpg" alt="Poster 8" loading="lazy" onerror="this.src='https://picsum.photos/320/480?random=108'"><span class="poster-rank">8</span></div>
+          <div class="poster" role="listitem"><img src="assets/poster9.jpg" alt="Poster 9" loading="lazy" onerror="this.src='https://picsum.photos/320/480?random=109'"><span class="poster-rank">9</span></div>
+          <div class="poster" role="listitem"><img src="assets/poster10.jpg" alt="Poster 10" loading="lazy" onerror="this.src='https://picsum.photos/320/480?random=110'"><span class="poster-rank">10</span></div>
+          <div class="poster" role="listitem"><img src="assets/poster11.jpg" alt="Poster 11" loading="lazy" onerror="this.src='https://picsum.photos/320/480?random=111'"><span class="poster-rank">11</span></div>
+          <div class="poster" role="listitem"><img src="assets/poster12.jpg" alt="Poster 12" loading="lazy" onerror="this.src='https://picsum.photos/320/480?random=112'"><span class="poster-rank">12</span></div>
+        </div><!-- /.carousel-track -->
+
+        <button class="carousel-btn right" aria-label="Scroll right">&#10095;</button>
+      </div><!-- /.carousel-wrapper -->
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="container features-grid">
+      <div class="feature"><h3 data-i18n="feature_tv">Enjoy on your TV</h3><p data-i18n="feature_tv_desc">Watch on smart TVs, PlayStation, Xbox and more.</p></div>
+      <div class="feature"><h3 data-i18n="feature_download">Download your shows</h3><p data-i18n="feature_download_desc">Save shows to watch offline.</p></div>
+      <div class="feature"><h3 data-i18n="feature_everywhere">Watch everywhere</h3><p data-i18n="feature_everywhere_desc">Stream on phone, tablet, laptop and TV.</p></div>
+      <div class="feature"><h3 data-i18n="feature_kids">Create profiles for kids</h3><p data-i18n="feature_kids_desc">Give children their own safe space.</p></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+<section class="faq container">
+  <h2 data-i18n="faq_title">Frequently Asked Questions</h2>
+
+  <details>
+    <summary data-i18n="faq_q1">What is Rahul kori part1?</summary>
+    <p data-i18n="faq_a1">My name is Rahul Kori, I made this website just to practice coding.</p>
+  </details>
+
+  <details>
+    <summary data-i18n="faq_q2">How did you make this website?</summary>
+    <p data-i18n="faq_a2">I made this website with the help of ChatGPT. Without it, I couldn’t have made it.</p>
+  </details>
+
+  <details>
+    <summary data-i18n="faq_q3">Have you learned web development?</summary>
+    <p data-i18n="faq_a3">I am still learning. This website is part of my practice.</p>
+  </details>
+
+    <form class="email-cta compact" action="#" method="get" novalidate>
+      <input class="email-input" type="email" data-i18n-placeholder="email_placeholder" placeholder="Email address" required>
+      <button class="btn btn-primary" type="submit" data-i18n="get_started">Get Started</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="#" data-i18n="footer_faq">FAQ</a>
+      <a href="#" data-i18n="footer_privacy">Privacy</a>
+      <a href="#" data-i18n="footer_help">Help Centre</a>
+      <a href="#" data-i18n="footer_jobs">Jobs</a>
+    </div>
+
+    <div class="social-links">
+      <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f" aria-hidden="true"></i><span class="visually-hidden">Facebook</span></a>
+      <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter" aria-hidden="true"></i><span class="visually-hidden">Twitter</span></a>
+      <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram" aria-hidden="true"></i><span class="visually-hidden">Instagram</span></a>
+      <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube" aria-hidden="true"></i><span class="visually-hidden">YouTube</span></a>
+      <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin-in" aria-hidden="true"></i><span class="visually-hidden">LinkedIn</span></a>
+    </div>
+
+    <p class="copyright">© 2025 MyFlix. <span data-i18n="all_rights">All rights reserved.</span></p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
