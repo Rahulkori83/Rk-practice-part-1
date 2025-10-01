@@ -1,5 +1,5 @@
 /* ==========================
-   Modernized MyFlix Theme
+   Modernized MyFlix Theme (Full-Screen Optimized)
 ========================== */
 
 /* THEME VARIABLES */
@@ -16,13 +16,27 @@
 
 /* Reset */
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html, body { height: 100%; }
+html, body {
+  height: 100%;
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
 body {
   background: var(--bg);
   color: var(--text);
   font-family: "Inter", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+
+  /* Keep footer at bottom */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  /* Prevent horizontal scrollbars */
+  overflow-x: hidden;
 }
 
 /* Constrained container */
@@ -61,6 +75,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 0 6px;
 }
 .logo {
   font-size: 2.2rem;
@@ -107,6 +122,8 @@ body {
 .hero {
   position: relative;
   min-height: 100vh;
+  min-height: 100dvh; /* dynamic viewport fix */
+  width: 100%;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -164,6 +181,8 @@ body {
 ========================== */
 .trending {
   padding: 40px 0 26px;
+  width: 100%;
+  max-width: 100%;
   background: linear-gradient(180deg, rgba(0,0,0,0.95), rgba(0,0,0,1));
 }
 .section-title {
@@ -267,7 +286,11 @@ body {
 /* ==========================
    FEATURES
 ========================== */
-.features { padding: 32px 0; }
+.features {
+  padding: 32px 0;
+  width: 100%;
+  max-width: 100%;
+}
 .features-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -289,7 +312,11 @@ body {
 /* ==========================
    FAQ
 ========================== */
-.faq { padding: 36px 0 60px; }
+.faq {
+  padding: 36px 0 60px;
+  width: 100%;
+  max-width: 100%;
+}
 .faq details {
   background: #1c1c1c;
   padding: 12px 14px;
@@ -311,7 +338,9 @@ body {
   padding: 30px 20px;
   background: #111;
   text-align: center;
-  margin-top: 40px;
+  margin-top: auto; /* pushes footer down */
+  width: 100%;
+  max-width: 100%;
 }
 .footer-links {
   display: flex;
@@ -353,7 +382,6 @@ body {
   .poster { flex-basis: 140px; }
 }
 @media (max-width: 640px) {
-  .header-inner { padding: 0 6px; }
   .hero-content { padding: 70px 0; }
   .email-cta { flex-direction: column; align-items: center; }
   .email-input { min-width: 180px; width: 100%; max-width: 420px; }
